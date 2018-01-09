@@ -2,7 +2,7 @@
 
 In this documentation we provide a tutorial of how to use SFCPerf, an automatic performance framework evaluation framework for Service Function Chaining.
 
-SFCPerf describes all experimental configuration as a single workflow and provides automatic environment creation and setup, network configuration, experimental data measurement, experiment execution and control, and data preliminary analysis. It also provides repeatability for experimenting different network functions and virtualization infrastructures. 
+SFCPerf describes all experimental configuration as a single workflow and provides automatic environment creation and setup, automatic network configuration, experimental data measurement, experiment execution and control, and data preliminary analysis. It also provides repeatability for experimenting different network functions and virtualization infrastructures. 
 
 The topology of SFCPerf framework is illustrated below.
 <img src="https://github.com/ijochem/SFCPerf/raw/master/images/sfcperf-topology.png" width="70%">

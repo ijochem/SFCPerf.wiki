@@ -1,5 +1,11 @@
 ## Introduction
 
+SFC provide an automatic performance framework evluationa framework for Service Function Chaining.
+
+Deep details can be found on SFCPerf [White Paper](https://www.gta.ufrj.br/ftp/gta/TechReports/SMD18.pdf)
+
+<img src="https://github.com/ijochem/SFCPerf/raw/master/images/sfcperf-topology.png" width="70%">
+
 ## Requirements
 
 **SFC Platform**

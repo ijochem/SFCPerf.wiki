@@ -26,5 +26,6 @@ Kibana 6.1.1 [download](https://www.elastic.co/downloads/kibana)
 Configure the experiment and platform variables in test-file.json.
 
 Run experiment with
-
+  ```
   python JSONReader.py test-file.json
+  ```

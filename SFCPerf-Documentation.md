@@ -23,7 +23,7 @@ Kibana 6.1.1 [download](https://www.elastic.co/downloads/kibana)
 
 ## Usage
 
-Configure the experiment and platform variables in test-file.json
+Configure the experiment and platform variables in test-file.json.
 
 Run experiment with
 

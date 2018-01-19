@@ -21,12 +21,10 @@ ElasticSearch 6.1.1 [download](https://www.elastic.co/downloads/elasticsearch)
 
 Kibana 6.1.1 [download](https://www.elastic.co/downloads/kibana)
 
-## Basic Installation
+## Usage
 
-## Test Configuration
+Configure the experiment and platform variables in test-file.json
 
-## Test Execution
+Run experiment with
 
-## Add New Performance Test Module
-
-## Add New SFC Platform Driver
+  python JSONReader.py test-file.json
